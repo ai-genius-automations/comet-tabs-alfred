@@ -22,8 +22,8 @@ const sh = s => "'" + String(s).replace(/'/g, "'\\''") + "'";
 
 function run(args) {
   const t0 = Date.now();
-  const browserName = envVar('browser', 'Comet');
-  const bundle = envVar('bundle', 'ai.perplexity.comet');
+  const browserName = envVar('browser', 'Google Chrome');
+  const bundle = envVar('bundle', 'com.google.Chrome');
   const action = envVar('action', 'focus');
   const query = args[0];
   const [winId, tabIndex] = query.split(",").map(x => parseInt(x));
