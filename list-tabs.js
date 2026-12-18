@@ -9,7 +9,7 @@ const host = url => { const m = url.match(/^\w+:\/\/([^\/?#]+)/); return m ? m[1
 const dupKey = url => url.replace(/#.*$/, "").replace(/\/$/, "");
 
 function run(args) {
-  const browsers = (args[0] || "Comet").split(",");
+  const browsers = (args[0] || "Google Chrome").split(",");
   const multi = browsers.length > 1;
   const tabs = [];
   const notRunning = [];
